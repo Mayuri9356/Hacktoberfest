@@ -1,0 +1,15 @@
+# check_leap_year.py - Hacktoberfest 2025 Contribution
+
+def is_leap(year):
+    """Checks if a given year is a leap year."""
+    if (year % 400 == 0) or (year % 4 == 0 and year % 100 != 0):
+        return True
+    else:
+        return False
+
+# Example usage
+year1 = 2024
+year2 = 2025
+
+print(f"Is {year1} a leap year? {is_leap(year1)}")
+print(f"Is {year2} a leap year? {is_leap(year2)}")
